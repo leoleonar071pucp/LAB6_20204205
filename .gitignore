@@ -1,0 +1,13 @@
+# Ignorar todos los archivos Markdown de contexto del curso
+*.md
+!README.md
+
+# Gradle/Android build files
+.gradle/
+**/build/
+**/local.properties
+.navigation/
+.idea/
+*.iml
+.DS_Store
+capture.png
